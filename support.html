@@ -4,93 +4,98 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — CSU Care</title>
-  <meta name="description" content="Get help with CSU Care: UAS7 logging, biologic injection reminders, iCloud sync, clinician PDF exports, and subscription management.">
+  <meta name="description" content="Support documentation, contact information, and frequently asked questions for CSU Care.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <header class="nav">
-      <a class="brand" href="index.html">
-        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
-          <rect width="64" height="64" rx="16" fill="#4F46E5"/>
-          <path d="M32 13 C38 22 46 30 46 39 C46 47 40 53 32 53 C24 53 18 47 18 39 C18 30 26 22 32 13 Z" fill="#7BC9FB"/>
-          <ellipse cx="32" cy="17" rx="10" ry="5" fill="#55CC89"/>
-          <circle cx="27" cy="37" r="2.3" fill="#1D2842"/>
-          <circle cx="37" cy="37" r="2.3" fill="#1D2842"/>
-          <path d="M28 42 Q32 45 36 42" fill="none" stroke="#1D2842" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-        <span>CSU Care</span>
-      </a>
-      <nav class="links" aria-label="Primary">
+  <header class="site-header">
+    <div class="shell-narrow site-header-inner">
+      <a class="wordmark" href="index.html">CSU Care</a>
+      <nav class="nav-links" aria-label="Primary">
         <a href="index.html">Overview</a>
-        <a href="support.html" class="active">Support</a>
+        <a href="support.html" aria-current="page">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <section class="hero">
-      <div class="badge mint">App Support</div>
+  <main class="shell-narrow">
+    <section class="doc-header">
+      <p class="eyebrow">Support &amp; Documentation</p>
       <h1>CSU Care Support</h1>
-      <p class="subtitle">Need help with symptom logging, iCloud sync, PDF reports, or subscriptions? Contact us directly or check the answers below.</p>
-      <div class="cta-row">
-        <a class="btn primary" href="mailto:contact.danielpicciau@gmail.com?subject=CSU%20Care%20Support">Email Support</a>
-        <a class="btn secondary" href="privacy.html">Privacy Policy</a>
+      <p class="lead">For technical assistance, feedback, or questions regarding your data and subscriptions, contact support by email or consult the documentation below.</p>
+      <div class="meta-grid">
+        <div>
+          <span class="meta-label">Support Email</span>
+          <span class="meta-value"><a href="mailto:contact.danielpicciau@gmail.com">contact.danielpicciau@gmail.com</a></span>
+        </div>
+        <div>
+          <span class="meta-label">Typical Response</span>
+          <span class="meta-value">Within 2 business days</span>
+        </div>
+        <div>
+          <span class="meta-label">Supported Platforms</span>
+          <span class="meta-value">iPhone, iPad, Apple Watch</span>
+        </div>
       </div>
     </section>
 
-    <div class="card">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:contact.danielpicciau@gmail.com">contact.danielpicciau@gmail.com</a></p>
-      <p>We aim to reply within 2 business days. Please avoid attaching sensitive personal medical photos when emailing support.</p>
+    <div class="doc-body">
+      <section class="doc-section">
+        <h2>Frequently Asked Questions</h2>
+
+        <details open>
+          <summary>How are daily UAS and weekly UAS7 scores calculated?</summary>
+          <p>Each day you record itch severity (0–3) and wheals/hives (0–3) for a daily UAS score between 0 and 6. Weekly UAS7 (0–42) is the sum of 7 logged days within a complete 7-day window, aligned with the EAACI/GA²LEN/EuroGuiDerm/APAAACI international urticaria guideline. Unlogged days are never substituted with zero.</p>
+        </details>
+
+        <details>
+          <summary>How does iCloud sync work across devices?</summary>
+          <p>iCloud sync can be enabled or disabled in <strong>More → Privacy &amp; Security</strong>. Records sync exclusively through your personal Apple iCloud private database and cannot be read by the developer. When offline or signed out of iCloud, CSU Care continues saving locally on your device.</p>
+        </details>
+
+        <details>
+          <summary>How do I restore, change, or cancel CSU Care Premium?</summary>
+          <p>Subscriptions are billed and managed by Apple. To restore an existing subscription on a new device, open <strong>More → CSU Care Premium → Restore purchases</strong>. To switch between Monthly and Yearly plans or cancel at any time, open <strong>More → CSU Care Premium → Manage subscription</strong>, or go to <strong>iOS Settings → [Your Name] → Subscriptions</strong>.</p>
+        </details>
+
+        <details>
+          <summary>How do I export a clinician PDF or CSV file?</summary>
+          <p>Open the <strong>Reports</strong> tab to generate a free Summary PDF, export your complete symptom history as CSV, or (with CSU Care Premium) generate a multi-page Detailed clinician PDF. Generated files are stored temporarily in a protected container and automatically removed after 2 hours.</p>
+        </details>
+
+        <details>
+          <summary>How do I delete saved photos or erase all app data?</summary>
+          <p>Open <strong>More → Data Management</strong> to delete all saved symptom photographs or permanently erase all stored data. When iCloud sync is active, erasing data also clears your synced records from your private iCloud database.</p>
+        </details>
+
+        <details>
+          <summary>How do Simple Mode and Accessibility options work?</summary>
+          <p>You can switch between <strong>Simple Mode</strong> and <strong>Advanced Mode</strong> anytime under <strong>More → App Settings</strong>. Colour-vision palettes, high-contrast borders, Dynamic Type scaling, and Reduce Motion are available without a subscription under <strong>More → Accessibility</strong>.</p>
+        </details>
+      </section>
+
+      <section class="doc-section">
+        <h2>Contacting Support</h2>
+        <p>When emailing <a href="mailto:contact.danielpicciau@gmail.com?subject=CSU%20Care%20Support">contact.danielpicciau@gmail.com</a>, please include your iOS version, app version (shown under <strong>More → Personal Profile</strong>), and a brief description of the issue. Please do not include sensitive clinical photographs in support emails.</p>
+      </section>
+
+      <div class="notice">
+        <div class="notice-title">Medical &amp; Emergency Notice</div>
+        <p>CSU Care is a personal diary tool and does not provide medical advice or emergency monitoring. If you experience difficulty breathing, swelling of the tongue or throat, dizziness, or signs of a severe allergic reaction, seek emergency medical care immediately.</p>
+      </div>
     </div>
+  </main>
 
-    <div class="card">
-      <h2>Frequently Asked Questions</h2>
-
-      <details open>
-        <summary>How is my weekly UAS7 score calculated?</summary>
-        <p>Each day you score itch severity (0–3) and hives/wheals (0–3) for a daily UAS score of 0–6. Weekly UAS7 is the sum of 7 consecutive logged days (0–42), following the international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline. Missing days are never filled in as 0 — a weekly UAS7 is only shown once all 7 days in the window have been logged.</p>
-      </details>
-
-      <details>
-        <summary>How does iCloud sync work?</summary>
-        <p>You can turn iCloud sync on or off in <strong>More → Privacy &amp; Security</strong>. Your diary syncs privately through your personal Apple iCloud account. The developer cannot view or access your records. If you are offline or signed out of iCloud, CSU Care continues saving locally on your device.</p>
-      </details>
-
-      <details>
-        <summary>How do I manage, restore, or cancel CSU Care Premium?</summary>
-        <p>Subscriptions are billed and managed directly by Apple. To restore a purchase on a new device, open <strong>More → CSU Care Premium → Restore purchases</strong>. To change plans or cancel anytime, open <strong>More → CSU Care Premium → Manage subscription</strong>, or go to <strong>iOS Settings → [Your Name] → Subscriptions</strong>.</p>
-      </details>
-
-      <details>
-        <summary>How do I export a clinician PDF or CSV?</summary>
-        <p>Go to the <strong>Reports</strong> tab to generate a free Summary PDF, export your full history as a CSV spreadsheet, or (with CSU Care Premium) generate a Detailed multi-page clinician PDF report. Temporary export files are automatically cleaned up after 2 hours.</p>
-      </details>
-
-      <details>
-        <summary>How do I delete my photos or erase all my data?</summary>
-        <p>Go to <strong>More → Data Management</strong> to delete all saved symptom photos or erase all local app data at any time. If iCloud sync is enabled, erasing data also removes your synced records from your private iCloud container.</p>
-      </details>
-
-      <details>
-        <summary>How do Simple Mode and Accessibility settings work?</summary>
-        <p>Switch between <strong>Simple Mode</strong> (focused daily check-in and next injection) and <strong>Advanced Mode</strong> anytime from <strong>More → App Settings</strong>. Colour-vision palettes, high-contrast outlines, larger text support, and Reduce Motion are available for free under <strong>More → Accessibility</strong>.</p>
-      </details>
-    </div>
-
-    <div class="callout">
-      <strong>Important Medical Notice</strong>
-      <p>CSU Care is a personal diary tool and is not a medical device or emergency service. If you experience difficulty breathing, throat or tongue swelling, dizziness, or severe allergic symptoms, seek emergency medical care immediately.</p>
-    </div>
-
-    <footer>
+  <footer class="site-footer">
+    <div class="shell-narrow site-footer-inner">
       <span>&copy; 2026 Daniel Picciau · CSU Care</span>
-      <span>
-        <a href="index.html">Overview</a> ·
-        <a href="privacy.html">Privacy Policy</a> ·
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Apple Standard EULA</a>
-      </span>
-    </footer>
-  </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
